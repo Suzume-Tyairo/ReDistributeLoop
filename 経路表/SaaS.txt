@@ -1,0 +1,32 @@
+SaaS#sh ip route
+Codes: C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+     33.0.0.0/32 is subnetted, 1 subnets
+C       33.33.33.33 is directly connected, Loopback0
+     172.16.0.0/24 is subnetted, 3 subnets
+B       172.16.254.0 [20/110] via 10.0.0.1, 00:03:05
+B       172.16.255.0 [20/110] via 10.0.0.1, 00:03:05
+B       172.16.2.0 [20/120] via 10.0.0.1, 00:03:05
+     172.30.0.0/24 is subnetted, 2 subnets
+B       172.30.2.0 [20/0] via 10.0.0.2, 00:03:05
+B       172.30.1.0 [20/0] via 10.0.0.1, 00:03:05
+     10.0.0.0/24 is subnetted, 1 subnets
+C       10.0.0.0 is directly connected, FastEthernet0/0
+     11.0.0.0/24 is subnetted, 1 subnets
+B       11.0.0.0 [20/0] via 10.0.0.2, 00:03:07
+     31.0.0.0/32 is subnetted, 1 subnets
+B       31.31.31.31 [20/0] via 10.0.0.2, 00:03:08
+     30.0.0.0/32 is subnetted, 1 subnets
+B       30.30.30.30 [20/0] via 10.0.0.1, 00:03:08
+     15.0.0.0/32 is subnetted, 3 subnets
+C       15.15.15.5 is directly connected, Loopback5
+C       15.15.15.4 is directly connected, Loopback4
+C       15.15.15.3 is directly connected, Loopback3

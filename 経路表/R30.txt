@@ -1,0 +1,30 @@
+R30#sh ip route
+Codes: C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+     33.0.0.0/32 is subnetted, 1 subnets
+B       33.33.33.33 [20/0] via 10.0.0.3, 00:04:13
+     172.16.0.0/24 is subnetted, 3 subnets
+O       172.16.254.0 [110/110] via 172.30.1.1, 00:05:01, FastEthernet1/0
+O       172.16.255.0 [110/110] via 172.30.1.1, 00:05:01, FastEthernet1/0
+O       172.16.2.0 [110/120] via 172.30.1.1, 00:05:01, FastEthernet1/0
+     172.30.0.0/24 is subnetted, 2 subnets
+O       172.30.2.0 [110/1010] via 11.0.0.2, 00:05:01, FastEthernet0/0
+C       172.30.1.0 is directly connected, FastEthernet1/0
+     10.0.0.0/24 is subnetted, 1 subnets
+C       10.0.0.0 is directly connected, FastEthernet0/1
+     11.0.0.0/24 is subnetted, 1 subnets
+C       11.0.0.0 is directly connected, FastEthernet0/0
+     31.0.0.0/32 is subnetted, 1 subnets
+O       31.31.31.31 [110/11] via 11.0.0.2, 00:05:08, FastEthernet0/0
+     30.0.0.0/32 is subnetted, 1 subnets
+C       30.30.30.30 is directly connected, Loopback0
+     15.0.0.0/32 is subnetted, 1 subnets
+B       15.15.15.3 [20/0] via 10.0.0.3, 00:04:20
