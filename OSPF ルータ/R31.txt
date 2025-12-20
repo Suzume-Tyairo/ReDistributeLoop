@@ -1,0 +1,7 @@
+R31#show ip ospf border-routers
+
+OSPF Process 1 internal Routing Table
+
+Codes: i - Intra-area route, I - Inter-area route
+
+i 30.30.30.30 [10] via 11.0.0.1, FastEthernet0/0, ASBR, Area 0, SPF 3

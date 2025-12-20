@@ -1,0 +1,10 @@
+R11#show ip ospf border-routers
+
+OSPF Process 1 internal Routing Table
+
+Codes: i - Intra-area route, I - Inter-area route
+
+i 30.30.30.30 [110] via 172.16.255.1, FastEthernet0/1, ASBR, Area 0, SPF 4
+i 30.30.30.30 [110] via 172.16.254.2, Vlan20, ASBR, Area 0, SPF 4
+i 31.31.31.31 [120] via 172.16.255.1, FastEthernet0/1, ASBR, Area 0, SPF 4
+i 31.31.31.31 [120] via 172.16.254.2, Vlan20, ASBR, Area 0, SPF 4
